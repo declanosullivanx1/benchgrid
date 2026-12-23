@@ -1,0 +1,34 @@
+# Benchgrid Cloudflare Pages Edge Security & Caching Headers
+# UUIDv7: 01a2a519-c820-7fd5-ab5d-369057c280a3
+# SemVer: 10.0.0
+# Timestamp: 2026-12-23T22:51:00Z
+
+/*
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self';
+
+/src/styles/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/src/scripts/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/feeds/*
+  Cache-Control: public, max-age=300, stale-while-revalidate=86400
+
+/status*
+  Cache-Control: no-cache, no-store, must-revalidate
+  Pragma: no-cache
+  Expires: 0
+
+/
+  Cache-Control: public, max-age=0, must-revalidate
+
+/about
+  Cache-Control: public, max-age=0, must-revalidate
+
+/accessibility
+  Cache-Control: public, max-age=0, must-revalidate

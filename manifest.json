@@ -1,0 +1,29 @@
+{
+  "_meta": {
+    "uuidv7": "01a2a519-c820-7e2e-9c3b-7948ca22fdd4",
+    "semver": "10.0.0",
+    "timestampUtc": "2026-12-23T22:51:00Z",
+    "app": "Benchgrid"
+  },
+  "short_name": "Benchgrid",
+  "name": "Benchgrid Application Catalog & Portfolio",
+  "description": "Lightweight web portal for accessing a catalog of apps across stages.",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%231a1f24'/><text x='50' y='65' fill='%23ffffff' font-size='50' font-family='sans-serif' text-anchor='middle'>B</text></svg>",
+      "type": "image/svg+xml",
+      "sizes": "192x192 512x512",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#ffffff",
+  "theme_color": "#1a1f24",
+  "display": "standalone",
+  "orientation": "any",
+  "categories": [
+    "developer",
+    "productivity",
+    "utilities"
+  ]
+}

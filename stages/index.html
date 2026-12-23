@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<!--
+  Benchgrid Lifecycle Progression Matrix
+  UUIDv7: 01a2a519-c820-7b22-9098-dba602e58b3b
+  SemVer: 10.0.0
+  Timestamp: 2026-12-23T22:51:00Z
+-->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lifecycle Progression Matrix · Benchgrid</title>
+  <link rel="stylesheet" href="/src/styles/tokens.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header" role="banner">
+    <a href="/" class="brand-title">BENCHGRID</a>
+    <nav class="nav-cluster" aria-label="Primary Navigation">
+      <a href="/" class="nav-link">Catalog</a>
+      <a href="/stages/" class="nav-link" aria-current="page">Stages</a>
+      <a href="/collections/" class="nav-link">Collections</a>
+      <a href="/status/" class="nav-link">Status</a>
+    </nav>
+  </header>
+
+  <main id="main-content" class="main-wrapper" tabindex="-1">
+    <nav aria-label="Breadcrumb Navigation" style="margin-bottom: 12px;">
+      <a href="/" class="action-btn btn-secondary">&larr; Back to Catalog Index</a>
+    </nav>
+
+    <h1 class="catalog-title">Lifecycle Progression Matrix</h1>
+    <p class="portal-descriptor">
+      Single-pointer controls (SC 2.5.7). Discrete [Left] and [Right] buttons advance stages without drag gestures.
+    </p>
+
+    <!-- Polite Live Region (DEF-04) -->
+    <div id="stage-live-announcer" role="status" aria-live="polite" class="sr-only"></div>
+
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px;">
+      <!-- Concept -->
+      <section class="entry-card" aria-labelledby="h-concept" style="background-color: var(--bg-secondary);">
+        <h2 id="h-concept" style="font-size: 1.1rem; border-bottom: 2px solid var(--stage-concept); padding-bottom: 8px;">Concept (2)</h2>
+        <ul style="list-style: none; padding: 0; margin: 12px 0 0 0;">
+          <li style="background: var(--bg-primary); padding: 12px; border-radius: 6px; margin-bottom: 8px; border: 1px solid var(--border-subtle);">
+            <strong>TensorEmbed Micro</strong>
+            <p style="font-size: 0.8rem; margin: 4px 0 8px 0;">1-bit quantized neural embeddings.</p>
+            <div style="display: flex; justify-content: space-between;">
+              <button type="button" class="action-btn btn-disabled" disabled aria-disabled="true">&larr; Left</button>
+              <button type="button" class="action-btn btn-secondary" onclick="moveStage('TensorEmbed Micro', 'Prototype')">Right &rarr;</button>
+            </div>
+          </li>
+          <li style="background: var(--bg-primary); padding: 12px; border-radius: 6px; border: 1px solid var(--border-subtle);">
+            <strong>QuantumSim Lite</strong>
+            <p style="font-size: 0.8rem; margin: 4px 0 8px 0;">8-qubit pedagogical statevector simulator.</p>
+            <div style="display: flex; justify-content: space-between;">
+              <button type="button" class="action-btn btn-disabled" disabled aria-disabled="true">&larr; Left</button>
+              <button type="button" class="action-btn btn-secondary" onclick="moveStage('QuantumSim Lite', 'Prototype')">Right &rarr;</button>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <!-- Prototype -->
+      <section class="entry-card" aria-labelledby="h-proto" style="background-color: var(--bg-secondary);">
+        <h2 id="h-proto" style="font-size: 1.1rem; border-bottom: 2px solid var(--stage-prototype); padding-bottom: 8px;">Prototype (3)</h2>
+        <ul style="list-style: none; padding: 0; margin: 12px 0 0 0;">
+          <li style="background: var(--bg-primary); padding: 12px; border-radius: 6px; margin-bottom: 8px; border: 1px solid var(--border-subtle);">
+            <strong>PulseGrid Sensor Feed</strong>
+            <p style="font-size: 0.8rem; margin: 4px 0 8px 0;">Edge telemetry collector [Target: Offline].</p>
+            <div style="display: flex; justify-content: space-between;">
+              <button type="button" class="action-btn btn-secondary" onclick="moveStage('PulseGrid Sensor Feed', 'Concept')">&larr; Left</button>
+              <button type="button" class="action-btn btn-secondary" onclick="moveStage('PulseGrid Sensor Feed', 'Beta')">Right &rarr;</button>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <!-- Beta -->
+      <section class="entry-card" aria-labelledby="h-beta" style="background-color: var(--bg-secondary);">
+        <h2 id="h-beta" style="font-size: 1.1rem; border-bottom: 2px solid var(--stage-beta); padding-bottom: 8px;">Beta (3)</h2>
+        <ul style="list-style: none; padding: 0; margin: 12px 0 0 0;">
+          <li style="background: var(--bg-primary); padding: 12px; border-radius: 6px; margin-bottom: 8px; border: 1px solid var(--border-subtle);">
+            <strong>AgentCanvas</strong>
+            <p style="font-size: 0.8rem; margin: 4px 0 8px 0;">Multi-agent visual workflow graph editor.</p>
+            <div style="display: flex; justify-content: space-between;">
+              <button type="button" class="action-btn btn-secondary" onclick="moveStage('AgentCanvas', 'Prototype')">&larr; Left</button>
+              <button type="button" class="action-btn btn-secondary" onclick="moveStage('AgentCanvas', 'Live')">Right &rarr;</button>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <!-- Live -->
+      <section class="entry-card" aria-labelledby="h-live" style="background-color: var(--bg-secondary);">
+        <h2 id="h-live" style="font-size: 1.1rem; border-bottom: 2px solid var(--stage-live); padding-bottom: 8px;">Live (4)</h2>
+        <ul style="list-style: none; padding: 0; margin: 12px 0 0 0;">
+          <li style="background: var(--bg-primary); padding: 12px; border-radius: 6px; margin-bottom: 8px; border: 1px solid var(--border-subtle);">
+            <strong>TaskPulse CLI</strong>
+            <p style="font-size: 0.8rem; margin: 4px 0 8px 0;">Terminal task runner with JSON output.</p>
+            <div style="display: flex; justify-content: space-between;">
+              <button type="button" class="action-btn btn-secondary" onclick="moveStage('TaskPulse CLI', 'Beta')">&larr; Left</button>
+              <button type="button" class="action-btn btn-disabled" disabled aria-disabled="true">Right &rarr;</button>
+            </div>
+          </li>
+        </ul>
+      </section>
+    </div>
+
+    <!-- 8-Second Undo Toast Container -->
+    <div id="undo-toast" class="undo-toast-region hidden" role="status" aria-live="polite">
+      <span id="undo-text">Moved entry to new stage.</span>
+      <button type="button" class="action-btn btn-primary" onclick="triggerUndo()" style="min-height: 36px; padding: 4px 12px;">Undo</button>
+    </div>
+  </main>
+
+  <script>
+    let lastMove = null;
+    let toastTimer = null;
+    function moveStage(name, targetStage) {
+      const announcer = document.getElementById('stage-live-announcer');
+      const toast = document.getElementById('undo-toast');
+      const toastText = document.getElementById('undo-text');
+      lastMove = { name, targetStage };
+
+      announcer.textContent = `Moved ${name} to ${targetStage} stage.`;
+      toastText.textContent = `Moved "${name}" to ${targetStage} stage.`;
+      toast.classList.remove('hidden');
+
+      if (toastTimer) clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toast.classList.add('hidden');
+      }, 8000);
+    }
+
+    function triggerUndo() {
+      const announcer = document.getElementById('stage-live-announcer');
+      const toast = document.getElementById('undo-toast');
+      if (lastMove) {
+        announcer.textContent = `Reverted movement for ${lastMove.name}.`;
+        toast.classList.add('hidden');
+        lastMove = null;
+      }
+    }
+  </script>
+</body>
+</html>

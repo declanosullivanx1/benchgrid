@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<!--
+  Benchgrid Curated Collections & Feeds
+  UUIDv7: 01a2a519-c820-7eca-9c21-7f008e96e5b5
+  SemVer: 10.0.0
+  Timestamp: 2026-12-23T22:51:00Z
+-->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Curated Collections · Benchgrid</title>
+  <link rel="stylesheet" href="/src/styles/tokens.css">
+  <link rel="alternate" type="application/rss+xml" title="All Benchgrid Releases" href="/feeds/all.rss">
+  <link rel="alternate" type="application/feed+json" title="All Benchgrid Releases JSON" href="/feeds/all.json">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header" role="banner">
+    <a href="/" class="brand-title">BENCHGRID</a>
+    <nav class="nav-cluster" aria-label="Primary Navigation">
+      <a href="/" class="nav-link">Catalog</a>
+      <a href="/stages/" class="nav-link">Stages</a>
+      <a href="/collections/" class="nav-link" aria-current="page">Collections</a>
+      <a href="/status/" class="nav-link">Status</a>
+    </nav>
+  </header>
+
+  <main id="main-content" class="main-wrapper" tabindex="-1">
+    <h1 class="catalog-title">Curated Collections &amp; Feeds</h1>
+    <p class="portal-descriptor">Direct filtered presets and syndicate feeds (W3C RSS 2.0 &amp; JSON Feed 1.1).</p>
+
+    <div class="card-grid" role="feed" aria-label="Collections">
+      <article class="entry-card">
+        <div>
+          <span class="badge badge-live">Live Releases</span>
+          <h2 class="card-title">Production Ready Applications</h2>
+          <p class="card-summary">Applications with active releases, verified automated test passes, and open access.</p>
+        </div>
+        <div class="card-actions">
+          <a href="/?stage=live" class="action-btn btn-primary">Apply View &rarr;</a>
+          <a href="/feeds/live.rss" class="action-btn btn-secondary">RSS Feed</a>
+          <a href="/feeds/live.json" class="action-btn btn-secondary">JSON Feed</a>
+        </div>
+      </article>
+
+      <article class="entry-card">
+        <div>
+          <span class="badge badge-beta">Solo Developer</span>
+          <h2 class="card-title">Solo Dev Reference Patterns</h2>
+          <p class="card-summary">Architectural patterns, embedded SQLite structures, and local-first utilities.</p>
+        </div>
+        <div class="card-actions">
+          <a href="/?stage=all&lens=solo-dev" class="action-btn btn-primary">Apply View &rarr;</a>
+          <a href="/feeds/all.rss" class="action-btn btn-secondary">RSS Feed</a>
+          <a href="/feeds/all.json" class="action-btn btn-secondary">JSON Feed</a>
+        </div>
+      </article>
+    </div>
+  </main>
+</body>
+</html>

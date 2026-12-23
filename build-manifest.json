@@ -1,0 +1,99 @@
+{
+  "project": "Benchgrid",
+  "semver": "10.0.0",
+  "uuidv7": "01a2a519-c820-796f-bad8-11d3e92cc516",
+  "generatedUtc": "2026-12-23T22:51:00Z",
+  "totalFiles": 18,
+  "files": [
+    {
+      "path": "_headers",
+      "bytes": 1063,
+      "sha256": "7778cb52802a17232e960277085f0ab66d2222d35d54f50fb357266d17fae86d"
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 941,
+      "sha256": "234ae7850cc044023227b59b1f4299b4c5436d4b804070b8982d2a76c7d9bcec"
+    },
+    {
+      "path": "index.html",
+      "bytes": 5378,
+      "sha256": "2b482764186de642a8baae3619c0d636d96fe87a19c21577b8eb77b21ccb2464"
+    },
+    {
+      "path": "stages/index.html",
+      "bytes": 7853,
+      "sha256": "fc1af21ad455ba176ac87f6833810d9f5e9d47fdf42ec44387ceed7f7e8d683b"
+    },
+    {
+      "path": "collections/index.html",
+      "bytes": 2735,
+      "sha256": "3e476333c158e3186d46e6d71fd9e087106b264fb75a8fcf0f24f306c0081c79"
+    },
+    {
+      "path": "status/index.html",
+      "bytes": 3108,
+      "sha256": "b3e5a1c2e25c3c4335946dc88a234b9a268cd94ef17ecd9869f85d0c7e518a51"
+    },
+    {
+      "path": "about/index.html",
+      "bytes": 1521,
+      "sha256": "b834d1039b6d054eb1fd503022f16064c61329f15e0d4e04dec945f47b8c0d45"
+    },
+    {
+      "path": "accessibility/index.html",
+      "bytes": 1746,
+      "sha256": "c954c4fbf29f8b0a6ec889f89679a4004e88a68a1456c13556d8586322f53c6d"
+    },
+    {
+      "path": "apps/taskpulse-cli/index.html",
+      "bytes": 6788,
+      "sha256": "17c4a700a5fe764a5dcefe26c42cd4244befbd0f79d67f7cbfdb5e36aa78f022"
+    },
+    {
+      "path": "apps/pulsegrid-sensor/index.html",
+      "bytes": 6779,
+      "sha256": "9b0c0b876ed9623c1adc299641a3df31d61ef3d4fc1750f56495b72712e88209"
+    },
+    {
+      "path": "feeds/all.rss",
+      "bytes": 1006,
+      "sha256": "fd917a796a9fc36298ce883e981dfc405514357730040132f12dcb35eb1742b4"
+    },
+    {
+      "path": "feeds/all.json",
+      "bytes": 801,
+      "sha256": "6d9eb510ec80ea6b08f745c554513e587983c5a9086d37d13555f0098d8b0a41"
+    },
+    {
+      "path": "feeds/live.rss",
+      "bytes": 1005,
+      "sha256": "c1735964fbb3b8b209bf03d7dede0dce879317c743e89f6dd7bd5db8baea1d3c"
+    },
+    {
+      "path": "feeds/live.json",
+      "bytes": 800,
+      "sha256": "c9e9524ea44aa935f66ff157ff5bbe6ceab021bcfe285e1a4401fe91982555b2"
+    },
+    {
+      "path": "src/styles/tokens.css",
+      "bytes": 10530,
+      "sha256": "a343f9ace4f9da99dcc47ab9285c16e38792216b2ad1428ff04565d631fb79b4"
+    },
+    {
+      "path": "src/scripts/catalog.js",
+      "bytes": 11063,
+      "sha256": "291c1081a7cd9cca29ed284967571eb549ab82fe4665be3efe7df764ed62ab90"
+    },
+    {
+      "path": "src/scripts/bm25.js",
+      "bytes": 2967,
+      "sha256": "cd857c2f136a5c42774e968607cbf85cf1088006e56f8f5c3a2771f3cc73c6ce"
+    },
+    {
+      "path": "src/scripts/app.js",
+      "bytes": 8163,
+      "sha256": "2102f4fd791f89dcc08b53592748d24686deea807bf456a59e7c3e44f5f325cc"
+    }
+  ]
+}

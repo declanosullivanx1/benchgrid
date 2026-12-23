@@ -1,0 +1,25 @@
+{
+  "_meta": {
+    "uuidv7": "01a2a519-c820-7e5d-abf7-ea7539cf3bc7",
+    "semver": "10.0.0",
+    "timestampUtc": "2026-12-23T22:51:00Z"
+  },
+  "version": "https://jsonfeed.org/version/1.1",
+  "title": "Benchgrid Live Applications",
+  "home_page_url": "https://benchgrid.local/",
+  "feed_url": "https://benchgrid.local/feeds/live.json",
+  "description": "Applications across software development lifecycle stages.",
+  "items": [
+    {
+      "id": "https://benchgrid.local/apps/taskpulse-cli/",
+      "url": "https://benchgrid.local/apps/taskpulse-cli/",
+      "title": "TaskPulse CLI [Live]",
+      "content_text": "Terminal task runner with JSON output and local SQLite state.",
+      "date_published": "2026-12-23T22:51:00Z",
+      "tags": [
+        "Live",
+        "Open Access"
+      ]
+    }
+  ]
+}

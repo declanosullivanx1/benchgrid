@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<!--
+  Benchgrid System Health Console
+  UUIDv7: 01a2a519-c820-79d8-8f5d-91cd11153be4
+  SemVer: 10.0.0
+  Timestamp: 2026-12-23T22:51:00Z
+-->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>System Health Console · Benchgrid</title>
+  <link rel="stylesheet" href="/src/styles/tokens.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header" role="banner">
+    <a href="/" class="brand-title">BENCHGRID</a>
+    <nav class="nav-cluster" aria-label="Primary Navigation">
+      <a href="/" class="nav-link">Catalog</a>
+      <a href="/stages/" class="nav-link">Stages</a>
+      <a href="/collections/" class="nav-link">Collections</a>
+      <a href="/status/" class="nav-link" aria-current="page">Status</a>
+    </nav>
+  </header>
+
+  <main id="main-content" class="main-wrapper" tabindex="-1">
+    <h1 class="catalog-title">Catalog Health &amp; Completeness</h1>
+    <p class="portal-descriptor">
+      Grounded telemetry only (DEF-10). Strictly verified link states without fabricated uptime percentages.
+    </p>
+
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; margin-bottom: 24px;">
+      <div class="entry-card" style="text-align: center;">
+        <span style="font-size: 0.8rem; font-weight: 700; color: var(--text-secondary);">TOTAL APPS</span>
+        <span style="font-size: 2rem; font-weight: 700;">12</span>
+      </div>
+      <div class="entry-card" style="text-align: center;">
+        <span style="font-size: 0.8rem; font-weight: 700; color: var(--stage-live);">FULLY SPECIFIED</span>
+        <span style="font-size: 2rem; font-weight: 700;">11</span>
+      </div>
+      <div class="entry-card" style="text-align: center;">
+        <span style="font-size: 0.8rem; font-weight: 700; color: var(--status-offline);">TARGETS OFFLINE</span>
+        <span style="font-size: 2rem; font-weight: 700;">1</span>
+      </div>
+    </div>
+
+    <table class="build-audit-table" aria-label="Catalog Completeness">
+      <thead>
+        <tr>
+          <th scope="col">Application</th>
+          <th scope="col">Stage</th>
+          <th scope="col">Access State</th>
+          <th scope="col">Link Health</th>
+          <th scope="col">Readiness Note</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><a href="/apps/taskpulse-cli/"><strong>TaskPulse CLI</strong></a></td>
+          <td><span class="badge badge-live">Live</span></td>
+          <td>Open Access</td>
+          <td><span class="badge badge-live">[OK] Reachable</span></td>
+          <td>Production verified</td>
+        </tr>
+        <tr>
+          <td><a href="/apps/pulsegrid-sensor/"><strong>PulseGrid Sensor Feed</strong></a></td>
+          <td><span class="badge badge-prototype">Prototype</span></td>
+          <td>Unspecified</td>
+          <td><span class="badge badge-offline">[!] Offline</span></td>
+          <td>Unspecified</td>
+        </tr>
+      </tbody>
+    </table>
+  </main>
+</body>
+</html>
